@@ -1,0 +1,21 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"version": "v1.0.0",
+	"id": "cyberinator.permafrost",
+	"name": "Permafrost",
+	"developer": "cyberinator",
+	"description": "All-in-one frost-themed Geometry Dash 2.2091 mod menu combining Mega Hack, GDH, Eclipse, and Jade Lite features: 85+ modules, Hitboxes, StartPos Switcher, Custom HUD Labels, Replay Bot, Frame Stepper, and Show Trajectory!",
+	"tags": ["gameplay", "enhancement", "interface", "offline"],
+	"dependencies": {
+		"geode.node-ids": {
+			"version": ">=1.25.1",
+			"required": true
+		}
+	}
+}
